@@ -1,0 +1,33 @@
+{
+  "name": "framewave",
+  "version": "0.1.0",
+  "private": true,
+  "engines": { "node": ">=22.11.0" },
+  "scripts": {
+    "dev": "node --experimental-require-module node_modules/next/dist/bin/next dev --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "build": "node --experimental-require-module node_modules/next/dist/bin/next build --webpack",
+    "seed": "node --env-file=.env.local scripts/seed.mjs",
+    "verify:backend": "node --env-file=.env.local scripts/verify-backend.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.8.0",
+    "@supabase/supabase-js": "^2.95.3",
+    "lucide-react": "^0.563.0",
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "^16.1.6",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3"
+  }
+}
